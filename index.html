@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        #id1 {
+            width: 350px;
+            height: 425px;
+            border: 1px solid grey;
+            position: absolute;
+            top: 40px;
+            left: 500px;
+            /* background: linear-gradient(yellow, green, white, red); */
+
+            background: linear-gradient(135deg,
+                    rgba(63, 81, 181, 0.9),
+                    rgba(33, 150, 243, 0.9),
+                    rgba(153, 235, 246, 0.9),
+                    rgba(228, 237, 229, 0),
+                    rgba(156, 39, 176, 0.9));
+        }
+
+        h1 {
+            font-size: 50px;
+            font-family: sans-serif;
+            color: black;
+            margin-left: 60px;
+        }
+
+        #id2 {
+            margin-left: 40px;
+            border: 1px solid grey;
+            height: 35px;
+            width: 270px;
+
+        }
+
+        #id3 {
+            margin-left: 40px;
+            border: 1px solid grey;
+            height: 35px;
+            width: 270px;
+            margin-top: 10px;
+        }
+
+        #id6 {
+            background: blue;
+            color: white;
+            margin-top: 15px;
+            height: 35px;
+            width: 230px;
+            margin-left: 60px;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        p {
+            display: flex;
+            color: grey;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #id4 {
+            a {
+                text-decoration: none;
+                margin-left: 120px;
+                color: rgb(25, 201, 245);
+            }
+        }
+
+        img {
+            margin-top: -50px;
+            margin-left: -190px;
+            margin-bottom: -5px;
+        }
+
+        a {
+            color: black;
+            margin-left: 130px;
+            margin-top: -20px;
+            text-decoration: none;
+
+        }
+
+        #id5 {
+            height: 60px;
+            width: 350px;
+            border: 1px solid grey;
+            margin-top: 70px;
+            background: linear-gradient(135deg,
+                    rgba(13, 90, 172, 0.85),
+                    rgba(155, 89, 182, 0.85),
+                    rgba(159, 7, 40, 0.85),
+                    rgba(227, 108, 34, 0.85),
+                    rgba(240, 169, 1, 0.85));
+
+            p {
+                color: black;
+            }
+        }
+
+        button {
+            border: none;
+            color: blue;
+            cursor: pointer;
+            font-size: 15px;
+            background: transparent;
+        }
+    </style>
+</body>
+<div id="id1">
+    <h1>Instagram</h1>
+
+    <input type="text" placeholder="phone number,username,or email" id="id2"> <br>
+    <input type="password" placeholder="Password" id="id3">
+    <button id="id6">Log in</button>
+    <p>OR</p>
+    <div id="id4">
+        <a href="">Login in with Facebook</a>
+
+        <img src="data:image/png;base64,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"
+            alt="" height="20px" width="30px"> <br> <br>
+    </div>
+    <a href="#">Forgot password?</a>
+
+    <div id="id5">
+        <p>Don't have an account? <button>Sign up</button></p>
+    </div>
+</div>
+
+</html>
